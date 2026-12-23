@@ -1,0 +1,41 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-23 14:29:57,944 [    INFO] Validating 8 files
+2026-12-23 14:30:07,826 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:30:07,908 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:30:07,961 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:30:07,984 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:30:08,074 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:30:08,686 [    INFO] [1/8] sub-Mouse001/sub-Mouse001_ses-fluorescence.nwb: 1 issue
+2026-12-23 14:30:08,686 [    INFO] [2/8] sub-Mouse001/sub-Mouse001_ses-fluorescence2.nwb: 1 issue
+2026-12-23 14:30:08,745 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:30:08,781 [    INFO] [3/8] sub-Mouse001/sub-Mouse001_ses-behavior2.nwb: 16 issues
+2026-12-23 14:30:08,897 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:30:08,957 [    INFO] [4/8] sub-Mouse001/sub-Mouse001_obj-43j6c1_ophys.nwb: 1 issue
+2026-12-23 14:30:08,965 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:30:08,971 [    INFO] [5/8] sub-Mouse001/sub-Mouse001_ses-behavior.nwb: 33 issues
+2026-12-23 14:30:09,692 [    INFO] [6/8] sub-Mouse001/sub-Mouse001_ephys.nwb: 1 issue
+2026-12-23 14:30:09,840 [    INFO] [7/8] sub-Mouse001/sub-Mouse001_ophys.nwb: 1 issue
+2026-12-23 14:30:10,047 [    INFO] [8/8] sub-Mouse001/sub-Mouse001_obj-10zdbmq_ophys.nwb: 1 issue
+2026-12-23 14:30:11,355 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 63
+By severity:
+  ERROR: 4
+  WARNING: 51
+  INFO: 8
+By validator:
+  nwbinspector: 55
+  dandi: 8
+By standard:
+  N/A: 55
+  DANDI-LAYOUT: 8
+2026-12-23 14:30:11,355 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.23-14.29.56Z-3777.log
+2026-12-23 14:30:12,072 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.23-14.30.12Z-7391.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
